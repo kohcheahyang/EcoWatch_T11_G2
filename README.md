@@ -211,6 +211,4 @@ Objects already present during the warm-up are the **baseline** and are ignored.
 - Lighting, camera angle and blocked views affect accuracy. Test at the real site.
 - By default, photos and recordings show real people (testing mode). Before any real use: get approval from the JMB/MC,
   put up signs, restrict who can see the footage, and turn on `--blur`, in line with Malaysian PDPA requirements.
-#   E c o W a t c h _ T 1 1 _ G 2  
- #   E c o W a t c h _ T 1 1 _ G 2  
- 
+#
