@@ -1,0 +1,13 @@
+﻿alert_id,timestamp,location,items,count,severity,certainty,reason,snapshot,video,status,reviewed_by,review_time,review_note,action_type,action_note,action_by,action_time,penalty_amount,penalty_ref
+A0001,2026-12-08 18:23:55,Block A rubbish area (demo),bottle x1,1,Low,High,,snapshot_20261208_182355_High.jpg,A0001.mp4,Reported,,,,,,,,,
+A0002,2026-12-08 18:26:07,Block A rubbish area (demo),backpack x1,1,Low,Unsure,AI detection confidence is low (38%),snapshot_20261208_182607_Unsure.jpg,A0002.mp4,Pending review,,,,,,,,,
+A0003,2026-12-08 19:49:58,Block A rubbish area (demo),couch x1,1,Low,Unsure,AI detection confidence is low (43%),snapshot_20261208_194958_Unsure.jpg,A0003.mp4,Pending review,,,,,,,,,
+A0004,2026-12-08 19:51:50,Block A rubbish area (demo),bottle x1,1,Low,Unsure,Nobody was seen placing this object,snapshot_20261208_195150_Unsure.jpg,A0004.mp4,Pending review,,,,,,,,,
+A0005,2026-12-08 19:52:29,Block A rubbish area (demo),bottle x1,1,Low,Unsure,Nobody was seen placing this object,snapshot_20261208_195229_Unsure.jpg,A0005.mp4,Pending review,,,,,,,,,
+A0006,2026-12-08 19:54:15,Block A rubbish area (demo),umbrella x1,1,Low,High,,snapshot_20261208_195415_High.jpg,A0006.mp4,Reported,,,,,,,,,
+A0007,2026-12-08 19:56:20,Block A rubbish area (demo),chair x1,1,Low,High,,snapshot_20261208_195620_High.jpg,A0007.mp4,Reported,,,,,,,,,
+A0008,2026-12-08 19:57:11,Block A rubbish area (demo),backpack x1,1,Low,Unsure,AI detection confidence is low (39%),snapshot_20261208_195711_Unsure.jpg,A0008.mp4,Pending review,,,,,,,,,
+A0009,2026-12-17 16:26:32,Block A rubbish area (demo),chair x1,1,Low,High,,snapshot_20261217_162632_High.jpg,A0009.mp4,Reported,,,,,,,,,
+A0010,2026-12-17 16:39:53,Block A rubbish area (demo),bottle x1,1,Low,High,,snapshot_20261217_163953_High.jpg,A0010.mp4,Reported,,,,,,,,,
+A0011,2026-12-17 16:40:22,Block A rubbish area (demo),bottle x1,1,Low,Unsure,AI detection confidence is low (40%),snapshot_20261217_164022_Unsure.jpg,A0011.mp4,Pending review,,,,,,,,,
+A0012,2026-12-17 17:06:47,Block A rubbish area (demo),chair x1,1,Low,High,,snapshot_20261217_170647_High.jpg,A0012.mp4,Reported,,,,,,,,,

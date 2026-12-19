@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+streamlit>=1.37
+pandas
+requests
+imageio
+imageio-ffmpeg
